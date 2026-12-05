@@ -1,83 +1,122 @@
-<html><head><title>Bhagavad-Gita: Chapter 6, Verse 27</title></head>
+<html><head><title>Bhagavad-Gita: Chapter 7, Verse 12</title></head>
 <body text=#f8e7cd bgcolor=#000066 link=#e8e7fd vlink=#f0e0c0>
-<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 6</font></b></td><td valign=middle align=center><b><font size=5>The Science of Self Realization</font></b></td><td valign=middle align=center><b><font size=5>Verse 27</font></b></td></tr><tr>
-<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06-sel.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-06-22-1.png" width=350></center>
+<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 7</font></b></td><td valign=middle align=center><b><font size=5>Knowledge of the Ultimate Truth</font></b></td><td valign=middle align=center><b><font size=5>Verse 12</font></b></td></tr><tr>
+<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07-sel.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-07-12-1.png" width=350></center>
 
-<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/06-22.mp3">Your browser does not support audio element</audio></div>
-<p><center><h2>Transliteration</h2><p><img src="png/verse-06-22-2.png" width=400></center>
+<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/07-12.mp3">Your browser does not support audio element</audio></div>
+<p><center><h2>Transliteration</h2><p><img src="png/verse-07-12-2.png" width=400></center>
 
-<p><center><h2>Anvaya</h2><p><img src="png/verse-06-22-3.png" width=550></center>
+<p><center><h2>Anvaya</h2><p><img src="png/verse-07-12-3.png" width=550></center>
 
-<p><center><h2>Translation</h2><p><img src="png/verse-06-22-4.png" width=550></center>
+<p><center><h2>Translation</h2><p><img src="png/verse-07-12-4.png" width=550></center>
 
-</td><td width=100 valign=top><dt><center><dt><a href="verse-06-21.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-06-23.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
-<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/06-22.mp3"></audio></td></tr>
-<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/06-22.mp3"></audio></td></tr>
+</td><td width=100 valign=top><dt><center><dt><a href="verse-07-11.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-07-13.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/07-12.mp3"></audio></td></tr>
+<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/07-12.mp3"></audio></td></tr>
 </table><p>
 </td></tr>
 </table></center>
 </td></tr></table>
 <br><div align=center><h2>Commentaries of the Four Authorized Vaisnava Sampradayas</h2><b>as confirmed in the Garga Samhita Canto 10, Chapter 61, Verses 23, 24, 25, 26</b></div><table width=100% cellspacing=16 cellpadding=6><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Rudra Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic06-2.jpg" width=60><br><font size=1>Visnuswami</font></td></tr></table><center>Sridhara Swami's Commentary</center><p><div align=justify><p>
-To the person who again and again brings their mind  under  control  by  the
-process of withdrawal from all external designations the bliss  of  <i>yoga</i>  or
-the science of the individual consciousness  attaining  communion  with  the
-ultimate consciousness manifests  as  soon  as  all  remnants  of  <i>rajas</i>  of
-passion have been eliminated. So Lord Krishna is  declaring  that  for  this
-superior <i>yoga</i> for whom <i>rajas</i> is no longer an influence  and  whose  mind  is
-completely tranquil and content. To this  peerless  <i>yogi</i>  who  has  achieved
-<i>atma tattva</i> or realisation of the soul, it  is  without  a  doubt  that  the
-supreme bliss comes of its own accord  and  the  ultimate  consciousness  is
-attained.
+<p>
+<p>
+Lord Krishna states that even the three modes which result from the  actions
+of all living entities being the serene <i>sattvikas</i> in mode  of  goodness  who
+have total control over their minds and bodies, as well as the <i>rajasikas</i>  in
+the mode of passion who are  full of pride and  desire  pleasure,  and  also
+the <i>tamasikas</i> in the mode of nescience which contain  anguish,  despair  and
+deluison. All these  three  modes  arise  from  Lord  Krishna  as  they  are
+products of <i>prakriti</i> or material nature which  manifests  solely  from  Him.
+Yet He is not part of <i>prakriti</i>  nor  is  He  influenced  by  them  like  all
+embodied beings  because  <i>prakriti</i>  abides  within  Him  and  is  under  His
+complete control.
+<p>
+<p>
+<p>
 <p>
 </div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Brahma Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic05-2.jpg" width=60><br><font size=1>Madhvacarya</font></td></tr></table><center>Madhvacarya's Commentary</center><p><div align=justify><p>
-Lord Krishna states <i>brahma-bhutam</i> which means endowed with  the  realisation
-of the <i>Brahman</i> or spiritual substratum pervading all existence.
+Lord Krishna declares <i>na tu aham  tesu</i>  meaning  I  am  not  in  them  which
+denotes that He is not dependent on them but they are dependent on Him.  The
+Gita Kalpa states: All the worlds are dependent upon the  Supreme  Lord  but
+He is not dependent on anything.
+<p>
+Now begins the summation.
+<p>
+The three <i>gunas</i> or the modes of <i>sattvas</i> or goodness, <i>rajas</i>  or  passion  and
+<i>tamas</i> or  nescience  all  arise  from  <i>prakriti</i>  or  material  nature  which
+manifests from Lord Krishna alone but He is not influenced by  them  nor  is
+He dependent upon anything.
 <p>
 </div></td></tr><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Sri Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic07-2.jpg" width=60><br><font size=1>Ramanuja</font></td></tr></table><center>Ramanuja's Commentary</center><p><div align=justify><p>
 <p>
-A peaceful mind means a mind immovably situated  in  constant  mediation  on
-the <i>atma</i> or soul. Once this is accomplished it is  quite  natural  that  the
-<i>yogi</i>  or  one  perfecting  the  science  of  the  individual   consciousness
-attaining communion with the ultimate consciousness by <i>dhyana</i> or  meditation
-soon has all blemishes and sins completely purged. The  words  <i>santa-rajasam</i>
-means the quality of  <i>rajas</i> or passion has become <i>santa</i> or  peaceful.  Hence
-one  becomes  imbued  with  the  qualities  of  the  <i>Brahmam</i>  or   spiritual
-substratum pervading all existence and which also refers to the <i>atma</i> and re-
-establishs one into their true essence of spiritual  splendour.  To  such  a
-<i>yogi</i> comes <i>atma  tattva</i>  or  realisation  of  the  soul  and  exquisite  and
-phenomenal transcendental  felicity.  The  word  used  by  Lord  Krishna  <i>hi</i>
-meaning verily, is an indeclinable particle which gives  a  reason  denoting
-that by the reason of  <i>atma  tattva</i>  being  essentially  blissful  the  <i>yogi</i>
-becomes blissful as well.
+<p>
+<p>
+<p>
+Lord Krishna is  explaining  that  whatever  is  existing  in  all  creation
+possessing the characteristics of the three <i>gunas</i> or modes being  <i>sattva</i>  or
+goodness, <i>rajas</i> or passion  and  <i>tamas</i>  or  nescience  which  combines  into
+bodies and senses and objects for enjoyment comes from <i>prakriti</i> or  material
+nature all emanate solely from the Supreme Lord. Constituting  His  body  as
+they do, they all eternally reside within Him; but <i>na tv aham  tesu</i>  meaning
+He is not in them. However regarding all other  sentient  beings  throughout
+creation the <i>atma</i> or soul is seen to depend upon the physical body  for  its
+residence but without a soul the vitality is  deactivated  in  the  physical
+body and it will perish. But the Supreme Lord possessing  a  transcendental,
+spiritual body which is not material does not depend  upon  physicality.  He
+is totally independent and although He has ordered things in such a  way  as
+to reside in all sentient beings it is for no other purpose  then  His  <i>lila</i>
+or pastime.
+<p>
+<p>
 <p>
 <p>
 </div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Kumara Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic08-2.jpg" width=60><br><font size=1>Nimbaditya</font></td></tr></table><center>Kesava Kasmiri's Commentary</center><p><div align=justify><p>
-After  the  <i>yogi</i>  or  one  perfecting  the   science   of   the   individual
-consciousness with the ultimate consciousness has withdrawn  the  mind  from
-sense objects and secured it in the <i>atma;</i> then  the  mind  becoming  utterly
-serene achieves the supreme bliss that is sublime as  a  matter  of  course.
-Lord Krishna speaks of two alternatives: one is <i>santa-rajasam</i> or  free  from
-passion and the second is <i>akalmasam</i> or free from the blemishes of desire  in
-other words sinless. Such a person is  <i>brahma-bhutam</i>  or  endowed  with  the
-realisation of  the  <i>Brahman</i>  or  the  spiritual  substratum  pervading  all
-existence.
+What more needs to be said. The Supreme Lord Krishna is the  sole  cause  of
+creation and all living entities. He iterates this with the words  <i>ye  caiva</i>
+meaning and certainly all these others of the three  <i>gunas</i>  or  modes  being
+those born in <i>sattvas</i> or goodness with  discrimination  and  sense  control,
+those born in <i>rajas</i> or passion with pride  and  desire  and  those  born  in
+<i>tamas</i> or ignorance with inertia and delusion. The  original  source  of  all
+living entities is exclusively Lord Krishna but their birth in  any  of  the
+three <i>gunas</i> is caused  exclusively  by  their  own  actions  and  subsequent
+reactions since time immemorial. If one is to say that the reactions may  be
+the Supreme Lords also because He is the original, it  is  refuted  by  this
+verse stating that although they emanate from Him, He is not dependent  upon
+the living entities as in the case of the <i>atma</i>  or  soul  is  for  residence
+because all living entities abide in Him and are dependent upon Him.
 <p>
-</div></td></tr></table><center>Thus ends commentaries of chapter 6, verse 27 of the Srimad Bhagavad-Gita.</center>
-<p><center>Verse 27<br><dt><center><dt><a href="verse-06-21.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-06-23.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+The particle <i>tu</i> meaning however  suggests  another  interpretation  of  this
+verse which may be explained as the demi-gods evolve  from  the  quality  of
+<i>sattvas,</i> humans evolve from the quality of <i>rajas</i>  and  animals  evolve  from
+the quality of <i>tamas.</i> All have evolved from  Lord  Krishna  but  He  is  not
+dependent upon them. At times He incarnates in  the  material  creation  for
+the purpose of maintaining universal order or to enjoy His <i>lilas</i>  or  divine
+pastimes but to do so He does  not  have  to  give  up  His  transcendental,
+spiritual form for a material body as His attributes, powers  and  qualities
+all remain intact. All creation comprised of animate  and  inanimate  beings
+emanates solely from Him is sustained  by  Him  and  likewise  is  dissolved
+again back into Him. In the  relationship  between  cause  and  effect   the
+Supreme Lord is always superior due exclusively to His personal  potency  of
+powers, qualities and attributes with no other support. This is  because  He
+alone is the cause and the source,  the  maintainer  and  sustainer  of  the
+entire creation and is completely independent.
+<p>
+</div></td></tr></table><center>Thus ends commentaries of chapter 7, verse 12 of the Srimad Bhagavad-Gita.</center>
+<p><center>Verse 12<br><dt><center><dt><a href="verse-07-11.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-07-13.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
 </center><br><br><center>Copyright &copy; Bhagavad-Gita Trust 1998-2015</center>
 </td></tr></table>
 </body></html>
