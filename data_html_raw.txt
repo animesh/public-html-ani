@@ -1,77 +1,101 @@
-<html><head><title>Bhagavad-Gita: Chapter 2, Verse 64</title></head>
+<html><head><title>Bhagavad-Gita: Chapter 17, Verse 22</title></head>
 <body text=#f8e7cd bgcolor=#000066 link=#e8e7fd vlink=#f0e0c0>
-<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 2</font></b></td><td valign=middle align=center><b><font size=5>The Eternal Reality of the Soul's Immortality</font></b></td><td valign=middle align=center><b><font size=5>Verse 64</font></b></td></tr><tr>
-<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02-sel.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-02-63-1.png" width=350></center>
+<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 17</font></b></td><td valign=middle align=center><b><font size=5>The Threefold Divisions of Material Existance</font></b></td><td valign=middle align=center><b><font size=5>Verse 22</font></b></td></tr><tr>
+<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17-sel.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-17-19-1.png" width=350></center>
 
-<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/02-63.mp3">Your browser does not support audio element</audio></div>
-<p><center><h2>Transliteration</h2><p><img src="png/verse-02-63-2.png" width=400></center>
+<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/17-19.mp3">Your browser does not support audio element</audio></div>
+<p><center><h2>Transliteration</h2><p><img src="png/verse-17-19-2.png" width=400></center>
 
-<p><center><h2>Anvaya</h2><p><img src="png/verse-02-63-3.png" width=550></center>
+<p><center><h2>Anvaya</h2><p><img src="png/verse-17-19-3.png" width=550></center>
 
-<p><center><h2>Translation</h2><p><img src="png/verse-02-63-4.png" width=550></center>
+<p><center><h2>Translation</h2><p><img src="png/verse-17-19-4.png" width=550></center>
 
-</td><td width=100 valign=top><dt><center><dt><a href="verse-02-62.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-02-64.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
-<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/02-63.mp3"></audio></td></tr>
-<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/02-63.mp3"></audio></td></tr>
+</td><td width=100 valign=top><dt><center><dt><a href="verse-17-18.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-17-20.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/17-19.mp3"></audio></td></tr>
+<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/17-19.mp3"></audio></td></tr>
 </table><p>
 </td></tr>
 </table></center>
 </td></tr></table>
 <br><div align=center><h2>Commentaries of the Four Authorized Vaisnava Sampradayas</h2><b>as confirmed in the Garga Samhita Canto 10, Chapter 61, Verses 23, 24, 25, 26</b></div><table width=100% cellspacing=16 cellpadding=6><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Rudra Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic06-2.jpg" width=60><br><font size=1>Visnuswami</font></td></tr></table><center>Sridhara Swami's Commentary</center><p><div align=justify><p>
-It may be further submitted that since  it  is  impossible  to  control  the
-senses who by their very nature tend to be drawn towards senses objects,  it
-would be extremely difficult to overcome these  defects;  so  where  is  the
-possibility of  attaining  steady  wisdom.  Apprehending  such  doubts  Lord
-Krishna states in this verse and the next where he clarifies  that  one  who
-is free from both attachment and  aversion  although  amidst  sense  objects
-attains the mercy of the Supreme  Lord.  Here  Arjunas  fourth  question  is
-being answered  concerning  how  one  of  steady  wisdom  experiences  sense
-objects. The answer given in  this  verse  is  that  one  experiences  sense
-objects with ones sense under control.
+<p>
+<p>
+<p>
+<p>
+Concluding this theme Lord Krishna states that the <i>danam</i> or charity in  <i>tama</i>
+<i>guna</i> or the mode of ignorance is that which is  given  at  the  wrong  place
+meaning that  which  is  not  revealed  as  holy  or  sacred  in  the  Vedic
+scriptures. <i>Danam</i> given at the wrong time is like at  sunset  which  is  the
+time  when  ghosts  and  demons  become  active  or  when  the  astrological
+calculations are not favourable. <i>Danam</i> given to  unworthy  persons  such  as
+those masquerading as spiritual teachers who are not even  conscious  enough
+to be vegetarian and other charlatans who pretend they are spiritual but  in
+reality they have no knowledge of the <i>atma</i> the immortal soul, they  have  no
+knowledge of how to even get themselves out of <i>samsara</i> the  perpetual  cycle
+of birth and death  and  have  no  knowledge  of  the  Vedic  scriptures  or
+devotion to Lord Krishna. Even if accidently they are in a proper place  and
+by chance give <i>danam</i> at a proper time to a worthy recipient. Those  in  <i>tama</i>
+<i>guna</i> give it without proper regard and do so without  observing  the  proper
+etiquette warranted one so worthy. They will not be  hospitable.  They  will
+act haughty and not bow down and offer respects. If they are rich they  will
+disdainfully give a large amount of wealth but in a  contemptuous  way  like
+they are doing the holy saint a favour. All this is <i>danam</i> situated  in  <i>tama</i>
+<i>guna</i>
+<p>
 <p>
 </div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Brahma Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic05-2.jpg" width=60><br><font size=1>Madhvacarya</font></td></tr></table><center>Madhvacarya's Commentary</center><p><div align=justify><p>
-Lord Krishna is revealing how one is able to triumph over the senses in  the
-latter part of the verse. He states that even while experiencing the  senses
-if one has their mind under firm control the  senses  are  also  under  firm
-control  and  one  becomes  successful.  This  is  verified  by   the   word
-prasade which devotes success achieved by the mercy of the Supreme Lord.
-<p>
 </div></td></tr><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Sri Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic07-2.jpg" width=60><br><font size=1>Ramanuja</font></td></tr></table><center>Ramanuja's Commentary</center><p><div align=justify><p>
-Previously in verse 61 Lord Krishna has declared  that  who  ever  meditates
-exclusively on Him as the Lord of all, being the  soul  within  all  hearts,
-then by this all impurities are  eradicated  and  the  mind  becomes  clear,
-expunging all desires.  Here he says that the senses  become  destitute  and
-barren of all cravings and aversions when they are mastered by the  mind  in
-this manner. Rejecting all desires for sensual objects with  a  mind  firmly
-under control, one achieves lucidity of mind along  with  inner  purity  and
-blissfulness.
+<p>
+<p>
+<p>
+<p>
+Now Lord Krishna states that <i>danam</i>  or  charity  given  at  an  inauspicious
+location such as in cities  where  cows  are  slaughtered,  at  inauspicious
+times such as dark of night and to inauspicious persons such as meat  eaters
+are situated in <i>tama guna</i> the mode of darkness. Also showing  disrespect  by
+failing to properly welcome a worthy recipient such as a  Vaisnava  brahmana
+who knows <i>atma tattva</i> or knowledge of the immortal  soul.  As  also  showing
+disdain by failing to wash his feet and drink the water,  showing  dishonour
+by failing to offer ceremonial  etiquette  by  performing  <i>arati</i>  of  waving
+lamps, incense and flowers, etc. are all considered to be in <i>tama  guna</i>  the
+mode of ignorance even if accompanied with opulent gifts.
+<p>
+<p>
+<p>
 <p>
 </div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Kumara Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic08-2.jpg" width=60><br><font size=1>Nimbaditya</font></td></tr></table><center>Kesava Kasmiri's Commentary</center><p><div align=justify><p>
-Here Lord Krishna is explaining that there is no difficulty in  the  absence
-of control of the  senses if the mind is firmly under control. This  answers
-the last question of, How does such a one  walk  or  act?  The  particle  tu
-meaning but denotes a difference from what was  stated  earlier.  The  self-
-controlled aspirant who has their firmly inder  control  while  experiencing
-various sense objects through their disciplined senses which are  free  from
-aversion and attraction, achieves placidity and tranquillity of  mind.  This
-means that the mind has becomes purified.
+Here Lord Krishna speaks of the <i>danam</i> or charity characterised by <i>tama  guna</i>
+the mode of ignorance. The <i>danam</i> which is given at an  improper  place  such
+as a  city  where  cows  are  slaughtered  and  inhabited  by  degraded  and
+unrighteous people like <i>mlecchas</i> or meat eaters. The <i>danam</i> that is given  at
+an improper  time  such  as  the  48  minutes  of  twilight  or  during  the
+astrological  influence  of  the  nakshatras  or  stars  <i>Ashlesha,  Jyeshtha</i>
+and  <i>Mool.</i>  The  <i>danam</i>  that  is  given  to  unworthy  recipients  such   as
+charlatans, fools, pretenders, entertainers, etc.  The  <i>danam</i>  given  in  an
+insulting, complacent or pretentious  manner  even  if  given  to  a  worthy
+recipient at a proper time and place is spoiled due to  a  lack  of  respect
+and regard along with the absence of etiquette in honouring such a  one  and
+lack of faith in the absolute authority of the Vedic scriptures and so  must
+languish  in  the   mire  of  <i>tama  guna</i>  along  with   the   aforementioned
+improprieties.
 <p>
-</div></td></tr></table><center>Thus ends commentaries of chapter 2, verse 64 of the Srimad Bhagavad-Gita.</center>
-<p><center>Verse 64<br><dt><center><dt><a href="verse-02-62.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-02-64.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+<p>
+</div></td></tr></table><center>Thus ends commentaries of chapter 17, verse 22 of the Srimad Bhagavad-Gita.</center>
+<p><center>Verse 22<br><dt><center><dt><a href="verse-17-18.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-17-20.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
 </center><br><br><center>Copyright &copy; Bhagavad-Gita Trust 1998-2015</center>
 </td></tr></table>
 </body></html>
