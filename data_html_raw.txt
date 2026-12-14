@@ -1,108 +1,80 @@
-<html><head><title>Bhagavad-Gita: Chapter 5, Verse 19</title></head>
+<html><head><title>Bhagavad-Gita: Chapter 11, Verse 33</title></head>
 <body text=#f8e7cd bgcolor=#000066 link=#e8e7fd vlink=#f0e0c0>
-<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 5</font></b></td><td valign=middle align=center><b><font size=5>Action and Renunciation</font></b></td><td valign=middle align=center><b><font size=5>Verse 19</font></b></td></tr><tr>
-<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05-sel.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-05-18-1.png" width=350></center>
+<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 11</font></b></td><td valign=middle align=center><b><font size=5>The Vision of the Universal Form</font></b></td><td valign=middle align=center><b><font size=5>Verse 33</font></b></td></tr><tr>
+<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11-sel.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-11-31-1.png" width=350></center>
 
-<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/05-18.mp3">Your browser does not support audio element</audio></div>
-<p><center><h2>Transliteration</h2><p><img src="png/verse-05-18-2.png" width=400></center>
+<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/11-31.mp3">Your browser does not support audio element</audio></div>
+<p><center><h2>Transliteration</h2><p><img src="png/verse-11-31-2.png" width=400></center>
 
-<p><center><h2>Anvaya</h2><p><img src="png/verse-05-18-3.png" width=550></center>
+<p><center><h2>Anvaya</h2><p><img src="png/verse-11-31-3.png" width=550></center>
 
-<p><center><h2>Translation</h2><p><img src="png/verse-05-18-4.png" width=550></center>
+<p><center><h2>Translation</h2><p><img src="png/verse-11-31-4.png" width=550></center>
 
-</td><td width=100 valign=top><dt><center><dt><a href="verse-05-17.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-05-19.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
-<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/05-18.mp3"></audio></td></tr>
-<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/05-18.mp3"></audio></td></tr>
+</td><td width=100 valign=top><dt><center><dt><a href="verse-11-30.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-11-32.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/11-31.mp3"></audio></td></tr>
+<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/11-31.mp3"></audio></td></tr>
 </table><p>
 </td></tr>
 </table></center>
 </td></tr></table>
 <br><div align=center><h2>Commentaries of the Four Authorized Vaisnava Sampradayas</h2><b>as confirmed in the Garga Samhita Canto 10, Chapter 61, Verses 23, 24, 25, 26</b></div><table width=100% cellspacing=16 cellpadding=6><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Rudra Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic06-2.jpg" width=60><br><font size=1>Visnuswami</font></td></tr></table><center>Sridhara Swami's Commentary</center><p><div align=justify><p>
-<p>
-<p>
-<p>
-An argument may come that one who views equally things that are unequal do
-what is forbidden in the Vedic scriptures; so how can they be known as
-wise. Gautama has said that one should treat equals and unequals with
-difference and equality respectively for when equals are not honoured in
-the same manner as each other and unequals are honoured in the same way as
-equals then one reaps demerits in this life and the next. Lord Krishna
-responds to this with the words ihaeva meaning in this very life
-exemplifies that it possible in this very existence to achieve the Brahman
-or spiritual substratum pervading all existence and conquer samsara or the
-perpetual cycle of birth and death. But who is able to achieve this? Lord
-Krishna declares that those whose minds are established in equanimity, The
-reason being that the Brahman is equal and constant thus those with equal
-vision towards all have partaken of the quality of the Brahman. The
-statement by Gautama of reaping demerits is only true before one has
-realised the Brahman throughout every aspect of creation.
+Lord Krishna reiterates that it is His will that the Kauravas are to  perish
+and that Arjuna should arise  for  battle  and  attain  fame  by  conquering
+Bhishma, Drona and Karna  who  are  unable  to  be  conquered  even  by  the
+demigods. The Kauravas and their army have already  been  slain  before  the
+battle has even commenced by the desire of Lord Krishna through His  potency
+known as <i>kala</i> or all consuming  time  and  He  informs  Arjuna  that  he  is
+<i>nimitta-matram</i> or  merely  the  instrument,  for  accomplishing  this.  Lord
+Krishna addresses Arjuna as <i>savyasacin</i> meaning skilful with  the  left  hand
+because being ambidextrous he is able to shoot arrows equally with his  left
+hand as well as with his right hand.
 <p>
 </div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Brahma Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic05-2.jpg" width=60><br><font size=1>Madhvacarya</font></td></tr></table><center>Madhvacarya's Commentary</center><p><div align=justify><p>
-Here Lord Krishna  is  praising  those  evolved  beings  who  have  achieved
-equanimity of mind.
-<p>
 </div></td></tr><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Sri Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic07-2.jpg" width=60><br><font size=1>Ramanuja</font></td></tr></table><center>Ramanuja's Commentary</center><p><div align=justify><p>
 <p>
-<p>
-<p>
-<p>
-The word ihaiva means even here in this very life  while  engaged  in  karma
-yoga or the performance of  prescribed  Vedic  activities  followed  by  the
-words jitah sargo meaning conquers  creation  in  the  form  of  terminating
-samsara or the endless cycle of birth and death in the  material  existence.
-This is the result for one situated in  the  equanimity  of  perceiving  the
-atma or soul as equal in all living entities, they become fixed in the  atma
-itself. Then one becomes established in the Brahman or spiritual  substratum
-pervading  all  existence  which  is  indeed  victory  over  samsara.   Lord
-Krishna's purport is that those who have realised the  eternal  atma  within
-themselves and within all living entities are indeed enligtened  beings  and
-have  attained  moksa  or  liberation  from  material  existence.  How   one
-performing karma yoga  becomes  eligible  to  achieve  this  apex  ascending
-omniscience of atma perception is revealed next.
-<p>
+Lord Krishna is instructing Arjuna to arise from his lethargy  of  mind  and
+fight for  righteousness.  By  vanquishing  the  Kauravas  he  will  acquire
+lasting glory and enjoy the  prospering  kingdom  of  Earth  which  will  be
+rightfully administered and protected by the Pandavas.  Lord  Krishna  alone
+by Himself  has  already  determined  the  course  of  the  battle  and  the
+destruction of all the  unrighteous.  In  this  work  Arjuna  is  merely  an
+instrument and must only accept the role of conqueror  as  an  implement  of
+war. Arjuna is addressed as <i>savya-sacin</i>  or  expert  archer  from  the  root
+<i>shach</i> meaning equal. This was because he was ambidextrous and could  fix  an
+arrow to a bow shooting it equally with left or right hand.
 <p>
 </div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Kumara Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic08-2.jpg" width=60><br><font size=1>Nimbaditya</font></td></tr></table><center>Kesava Kasmiri's Commentary</center><p><div align=justify><p>
-Just as it is impossible for one in a room full  of  smoke  to  avoid  being
-affected and influenced; similarly for one existing in  this  transmigratory
-world of birth and death it  is  impossible  to  avoid  being  affected  and
-influenced. So how then is it possible to remain untouched in  this  strange
-world of continuous rebirth into new physical bodies? Lord Krishna uses  the
-words <i>ihaiva</i> in this very life  to  emphasise  that  those  who  have  equal
-vision by perception of the <i>atma</i> or eternal soul  residing  equally  in  all
-beings partake of its eternal transcendental nature and thus have ended  the
-cycle of transmigration and are untouched  by  reactions  to  actions  which
-hurls one incessantly into the material existence. Those who are  bewildered
-and infatuated with delusion  experience  this  world  as  unfathomable  and
-become recipients of <i>samsara</i> or the perpetual  cycle  of  birth  and  death.
-Those who achieve <i>atma tattva</i> or realisation of the soul  and  perceive  the
-<i>Brahman</i> or spiritual substratum  pervading  all  existence  as  well  attain
-victory over rebirth into this transmigratory world and <i>moksa</i> or  liberation
-from the material existence.
+The Supreme Lord Krishna is the absolute and independent controller  of  all
+creation, Every living being depends solely upon  Him  for  their  existence
+and maintenance. He is also the absolute and independent  destroyer  and  He
+confirms that all the warriors of  the  battle  are  <i>nihatam-purvam</i>  meaning
+already slain by His mere desire. Therefore as Lord Krishna  is  the  actual
+destroyer Arjuna should arise and defeat his enemies and win  glory  in  the
+form of slaying Bhishma, Drona, Karna etc. who were invincible even  to  the
+demigods. Vanquishing his mighty foes he and  his  brothers  can  abundantly
+enjoy the flourishing kingdom of Earth.  All  the  Kaurava  warriors  Arjuna
+will be fighting are already slain  before  he  fights  with  them  by  Lord
+Krishna and Arjuna  should  merely  as  a  conduit  be  the  Supreme  Lord's
+implement for slaying them. The vocative <i>savya-sacin</i> meaning  expert  archer
+reveals that Arjuna is  ambidextrous  and  able  to  discharge  arrows  with
+either hand.
 <p>
-The <i>atma</i> or soul has been declared to be imperishable having  indestructible
-attributes. It is always untouched by qualities of  the  physical  body  and
-the subtle body and is unmodifiable and eternal. Although  the  <i>atma</i>  exists
-in the bodies of all types of beings  and  this  includes  demi-god,  human,
-animal, plant and  fish;  the  <i>atma</i>  or  soul  is  never  present  within  a
-genetically created  clone,  neither  can  the  <i>atma</i>  ever  be  artificially
-manipulated to reside in the body of a genetically created clone.
-<p>
-</div></td></tr></table><center>Thus ends commentaries of chapter 5, verse 19 of the Srimad Bhagavad-Gita.</center>
-<p><center>Verse 19<br><dt><center><dt><a href="verse-05-17.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-05-19.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+</div></td></tr></table><center>Thus ends commentaries of chapter 11, verse 33 of the Srimad Bhagavad-Gita.</center>
+<p><center>Verse 33<br><dt><center><dt><a href="verse-11-30.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-11-32.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
 </center><br><br><center>Copyright &copy; Bhagavad-Gita Trust 1998-2015</center>
 </td></tr></table>
 </body></html>
