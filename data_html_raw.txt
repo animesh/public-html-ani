@@ -1,144 +1,60 @@
-<html><head><title>Bhagavad-Gita: Chapter 3, Verse 14</title></head>
+<html><head><title>Bhagavad-Gita: Chapter 17, Verse 12</title></head>
 <body text=#f8e7cd bgcolor=#000066 link=#e8e7fd vlink=#f0e0c0>
-<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 3</font></b></td><td valign=middle align=center><b><font size=5>The Eternal Duties of a Human Beings</font></b></td><td valign=middle align=center><b><font size=5>Verse 14</font></b></td></tr><tr>
-<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03-sel.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-03-14-1.png" width=350></center>
+<table cellpadding=0 cellspacing=6 border=0 width=100%><tr bgcolor=#8080c0><td align=center width=140><b><font size=5>Chapter 17</font></b></td><td valign=middle align=center><b><font size=5>The Threefold Divisions of Material Existance</font></b></td><td valign=middle align=center><b><font size=5>Verse 12</font></b></td></tr><tr>
+<td valign=top><a href="../"><img src="../Images/header-icon-120x50.jpg" border=0></a><p><dt><center><h2>Chapters</h2></center><p><center><a href="chapter-01.html"><img src="chapter-button-01.gif" border=0></a> <dt><a href="chapter-02.html"><img src="chapter-button-02.gif" border=0></a> <dt><a href="chapter-03.html"><img src="chapter-button-03.gif" border=0></a> <dt><a href="chapter-04.html"><img src="chapter-button-04.gif" border=0></a> <dt><a href="chapter-05.html"><img src="chapter-button-05.gif" border=0></a> <dt><a href="chapter-06.html"><img src="chapter-button-06.gif" border=0></a> <dt><a href="chapter-07.html"><img src="chapter-button-07.gif" border=0></a> <dt><a href="chapter-08.html"><img src="chapter-button-08.gif" border=0></a> <dt><a href="chapter-09.html"><img src="chapter-button-09.gif" border=0></a> <dt><a href="chapter-10.html"><img src="chapter-button-10.gif" border=0></a> <dt><a href="chapter-11.html"><img src="chapter-button-11.gif" border=0></a> <dt><a href="chapter-12.html"><img src="chapter-button-12.gif" border=0></a> <dt><a href="chapter-13.html"><img src="chapter-button-13.gif" border=0></a> <dt><a href="chapter-14.html"><img src="chapter-button-14.gif" border=0></a> <dt><a href="chapter-15.html"><img src="chapter-button-15.gif" border=0></a> <dt><a href="chapter-16.html"><img src="chapter-button-16.gif" border=0></a> <dt><a href="chapter-17.html"><img src="chapter-button-17-sel.gif" border=0></a> <dt><a href="chapter-18.html"><img src="chapter-button-18.gif" border=0></a> <dt></center></td><td valign=top><p><center><p><img src="png/verse-17-09-1.png" width=350></center>
 
-<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/03-14.mp3">Your browser does not support audio element</audio></div>
-<p><center><h2>Transliteration</h2><p><img src="png/verse-03-14-2.png" width=400></center>
+<div align=center>Sanskrit Vocal<br><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Sanskrit/verses/17-09.mp3">Your browser does not support audio element</audio></div>
+<p><center><h2>Transliteration</h2><p><img src="png/verse-17-09-2.png" width=400></center>
 
-<p><center><h2>Anvaya</h2><p><img src="png/verse-03-14-3.png" width=550></center>
+<p><center><h2>Anvaya</h2><p><img src="png/verse-17-09-3.png" width=550></center>
 
-<p><center><h2>Translation</h2><p><img src="png/verse-03-14-4.png" width=550></center>
+<p><center><h2>Translation</h2><p><img src="png/verse-17-09-4.png" width=550></center>
 
-</td><td width=100 valign=top><dt><center><dt><a href="verse-03-13.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-03-15.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
-<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/03-14.mp3"></audio></td></tr>
-<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/03-14.mp3"></audio></td></tr>
+</td><td width=100 valign=top><dt><center><dt><a href="verse-17-08.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-17-10.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+<p><br><br><div align=center>Audio</div><table><tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Hindi</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hindi/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/india-small.jpg" border=1 width=15 height=12></td><td>Bengali</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Bengali/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/usa-small.jpg" border=1 width=15 height=12></td><td>English</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/English/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/nethland-small.jpg" border=1 width=15 height=12></td><td>Dutch</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Dutch/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/germany-small.jpg" border=1 width=15 height=12></td><td>German</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/German/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/greece-small.jpg" border=1 width=15 height=12></td><td>Greek</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Greek/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/china-small.jpg" border=1 width=15 height=12></td><td>Chinese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Chinese/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/japan-small.jpg" border=1 width=15 height=12></td><td>Japanese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Japanese/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/france-small.jpg" border=1 width=15 height=12></td><td>French</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/French/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/spain-small.jpg" border=1 width=15 height=12></td><td>Spanish</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Spanish/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/italy-small.jpg" border=1 width=15 height=12></td><td>Italian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Italian/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/brazil-small.jpg" border=1 width=15 height=12></td><td>Portuguese</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Portuguese/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/israel-small.jpg" border=1 width=15 height=12></td><td>Hebrew</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Hebrew/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/saudi-small.jpg" border=1 width=15 height=12></td><td>Arabic</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Arabic/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/serbia-small.jpg" border=1 width=15 height=12></td><td>Serbian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Serbian/verses/17-09.mp3"></audio></td></tr>
+<tr><td><img src="Images/russia-small.jpg" border=1 width=15 height=12></td><td>Russian</td><td><audio controls><source type="audio/mpeg" src="/AudioArchive/Gita/Russian/verses/17-09.mp3"></audio></td></tr>
 </table><p>
 </td></tr>
 </table></center>
 </td></tr></table>
 <br><div align=center><h2>Commentaries of the Four Authorized Vaisnava Sampradayas</h2><b>as confirmed in the Garga Samhita Canto 10, Chapter 61, Verses 23, 24, 25, 26</b></div><table width=100% cellspacing=16 cellpadding=6><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Rudra Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic06-2.jpg" width=60><br><font size=1>Visnuswami</font></td></tr></table><center>Sridhara Swami's Commentary</center><p><div align=justify><p>
-Because it is due to actions that the Earth keeps revolving, actions  should
-be performed. This Lord Krishna is emphasising in this verse  and  the  next
-two verses with the words <i>bhavanti bhutani</i> meaning  beings  are  born.  They
-are born from food turned into semen., that  food  was  created  from  rains
-that resulted from <i>yagna</i> or  worship  and  that  worship  was  performed  by
-actions and from  the  efforts  of  those  was  accomplished.  This  is  the
-meaning. In the Manu Samhita III.76 it states that  the  <i>ghee</i>  or  clarified
-butter duly offered into the sacrificial fire ascends to the  sun  and  from
-that the sun manifests clouds full of rain. From rain results the growth  of
-food and from food humans come  into  existence  from  the  semen  of  males
-fertilising the eggs females. 
-<p>
-</div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Brahma Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic05-2.jpg" width=60><br><font size=1>Madhvacarya</font></td></tr></table><center>Madhvacarya's Commentary</center><p><div align=justify><p>
-<p>
-Actions are born from  the  Vedas  because  the  Vedas  prescribe  <i>yagna</i>  or
-worship and appeasement and the performance of <i>yagna</i>  is  done  by  actions.
-The Vedas arose out of the breath of the Supreme Brahman. This is  noted  by
-the word <i>brahmaksara</i> which means the supreme immutable Vedas which  was  the
-medium by  which  the  knowledge  of  the  ultimate  reality  was  revealed.
-Otherwise how could the Supreme Brahman which is  inconceivable,  without  a
-beginning and an end and complete within Himself ever been known.  The  word
-<i>aksara</i> in <i>brahmaksara</i> means the ultimate reality denoting the Supreme  Lord.
-When a primary meaning has been identified it is not  proper  to  accept  a
-secondary meaning  as  is  often  the  case  due  to  forgotten  traditions.
-Insentient objects cannot manifest by themselves they must be  created.  The
-magnitude of actions in creation, the unlimited resources  of  elements  and
-the awesome manifestation of time indicate inconceivable powers.  Since  the
-material worlds are but reflections of the spiritual worlds all  actions  in
-material existence emanate outwards with the energy of the Supreme  Lord  as
-the source.  This  does  not  directly  include  the  actions  exhibited  by
-sentient beings using free will only the  underlying  energy  that  empowers
-them.
+The <i>yagna</i> or acts  of  propitiation  and  worship  which  may  be  performed
+according  to  Vedic  scriptures   but   is   enacted   ostentatiously   for
+aggrandizement and  pompously  for  prestige  with  the  covert,  underlying
+desire for rewards is revealed by Lord Krishna as merely  situated  in  <i>raja</i>
+<i>guna</i> the mode of passion.
 <p>
 <p>
+</div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Brahma Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic05-2.jpg" width=60><br><font size=1>Madhvacarya</font></td></tr></table><font size=2>There is no commentary for this verse.</font>
+</td></tr><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Sri Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic07-2.jpg" width=60><br><font size=1>Ramanuja</font></td></tr></table><center>Ramanuja's Commentary</center><p><div align=justify><p>
+That <i>yagna</i> or acts of propitiation and worship which may  follow  the  Vedic
+scriptures but is ostentatiously enacted out of desire for prestige  with  a
+secret, greedy longing for enjoying the effects of rewards is  known  to  be
+situated in <i>raja guna</i> the mode of passion.
 <p>
+</div></td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Kumara Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic08-2.jpg" width=60><br><font size=1>Nimbaditya</font></td></tr></table><center>Kesava Kasmiri's Commentary</center><p><div align=justify><p>
+That <i>yagna</i> or propitiation and worship which  externally  may  be  performed
+according to the Vedic scriptures but internally is plagued with desires  to
+acquire the fruits of its rewards  and  is  ostentatiously  enacted  out  of
+pride and gregariously carried out for prestige is  irascibly  performed  in
+the mode of passion.
 <p>
-<p>
-The word <i>aksarani</i> refers to the eternality of the Supreme Lord. The  eternal
-Vedas have Him for their  source.  Because  He  is  eternal  the  Vedas  are
-eternal as well. There would be a flaw in anyone  thinking  that  the  Vedas
-were created because they could not have been so  without  prior  knowledge.
-They are eternally manifest and the Vedic scriptures reveal that  they  were
-exhaled by the breath of the Supreme Being. Exhaling is a natural  phenomena
-without any effort required indicating that the Vedas  manifested  from  the
-spiritual worlds without any conscious effort, this is the  inference  meant
-here.
-<p>
-<p>
-<p>
-<p>
-<p>
-In view of being  eternal  the  statements  of  being  created  have  to  be
-understood from the point of view of manifesting within  material  existence
-or perception of such not that it was actually created for the  first  time.
-An example of this is the treatise <i>Shatapatha  Brahmana</i>  which  is  said  to
-have been created by Yagnavalkya. How is it possible for  any  part  of  the
-eternal Vedic scriptures to be created by  anyone?  Yagnavalkya  blessed  by
-the Supreme achieved a high level of attainment and received it  within  his
-mind from the spiritual plane  and  transcribed  it  onto  palm  leaves  for
-posterity.
-<p>
-<p>
-<p>
-<p>
-<p>
-A statement clarified after deliberation is superior to one  spoken  without
-contemplation.  The Vedic scriptures are the  source  of  origin,  thus  the
-statement in Brahma Sutras I.I.III that the  Vedas  are  the  evidence  that
-Brahma is the creator. In the previous verse I.I.II the word <i>janmadyasya</i>  is
-used meaning from whom were created is the evidence  which  can  be  quoted.
-These verses do not suggest that the Vedas were born  from  <i>Brahman</i>  nor  do
-they infer the <i>Brahman</i> was the cause of  the  Vedas.  The  creating  of  the
-material worlds by the <i>Brahman</i>  from the five basic elements  given  to  him
-of water, earth, air, fire and ether does not preclude the creation  of  the
-Vedas nor would it be correct to assume that the  Vedas  were  created  this
-way. The creation of a most wonderful world is in no  way  superior  to  the
-eternal emanations of the Vedas. This also does not lead to  the  conclusion
-that the <i>Brahman</i> is omniscient even though the manifestation  of  the  Vedas
-is omniscient. Therefore the eternal Vedas coming from the spiritual  worlds
-are themselves the proof and the word <i>aksara</i> confirms this.  So  <i>Brahman</i>  is
-revealed through <i>yagna</i> and <i>Brahman</i> is revealed through Vedic scriptures  and
-the Vedas eternally establish <i>yagna</i> throughout the material  creation.  From
-knowledge of the Vedas and performance of <i>yagna</i> living entities prosper  and
-flourish. This is the eternal cycle.
-<p>
-<p>
-</div></td></tr><tr><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Sri Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic07-2.jpg" width=60><br><font size=1>Ramanuja</font></td></tr></table><font size=2>There is no commentary for this verse.</font>
-</td><td style="border: 1px solid" bgcolor=#404080 valign=top width=50%><div align=center><u>Kumara Vaisnava Sampradaya:</u></div><p><table align=left hspace=20 vspace=8 ><tr><td align=center><img hspace=8 src="/DiscipleSuccession/pics/icons/pic08-2.jpg" width=60><br><font size=1>Nimbaditya</font></td></tr></table><center>Kesava Kasmiri's Commentary</center><p><div align=justify><p>
-Lord Krishna has thus pointed out the  virtues  of  performing
-yagna or worship according to the Vedic  injunctions  and  the
-demerits incurred  by  ignoring  the  Vedic  prohibitions  and
-failing to perform yagna. He points  out  the  folly  of  non-
-performance of yagna in verses 14, 15 and 16  beginning  annad
-bhananti meaning food strengthens living  beings.  All  beings
-have evolved from and waxed strong from foods.  Production  of
-food is dependent on rain and rain is dependent on yagna which
-is dependent upon the activities performed by the Brahmins  as
-prescribed in the Vedas. This is the chanting of Vedic mantras
-by Brahmins and their offering the oblations such as  ghee  or
-clarified butter and seed grain such as sesame into the sacred
-fire. In Manu Samhita III.76 it has been presented in  another
-way: the oblations offered into the fire ascend  to  the  sun,
-from the sun comes clouds and  rain,  from  rainfall  food  is
-grown and from food beings come into existence.
-<p>
-</div></td></tr></table><center>Thus ends commentaries of chapter 3, verse 14 of the Srimad Bhagavad-Gita.</center>
-<p><center>Verse 14<br><dt><center><dt><a href="verse-03-13.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-03-15.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
+</div></td></tr></table><center>Thus ends commentaries of chapter 17, verse 12 of the Srimad Bhagavad-Gita.</center>
+<p><center>Verse 12<br><dt><center><dt><a href="verse-17-08.html"><img src="chapter-button-prev3-small.gif" border=0></a> <a href="verse-17-10.html"><img border=0 src="chapter-button-next3-small.gif"></a></center>
 </center><br><br><center>Copyright &copy; Bhagavad-Gita Trust 1998-2015</center>
 </td></tr></table>
 </body></html>
